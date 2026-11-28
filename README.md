@@ -3,6 +3,17 @@
 
 <img src="assets/banner.svg" width="100%" alt="Lahoucine Jakoum Cybersecurity Banner"/>
 
+</div>
+
+<h2 align="left">💻 Programming & Tools</h2>
+
+<p align="left">
+<img src="https://skillicons.dev/icons?i=python,fastapi,postgres,sqlite,git,github,vscode,linux,docker" />
+</p>
+
+<hr/>
+
+
 # LAHOUCINE JAKOUM
 
 ###  AI & Cybersecurity student 
