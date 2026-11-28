@@ -5,16 +5,21 @@
 
 </div>
 
+
 <h2 align="left">💻 Programming & Tools</h2>
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=python,fastapi,postgres,sqlite,git,github,vscode,linux,docker" />
+</p>
+
+<p align="left">
   <img src="https://img.shields.io/badge/AI_SECURITY-7B61FF?style=for-the-badge" />
   <img src="https://img.shields.io/badge/MACHINE_LEARNING-FF8C42?style=for-the-badge" />
   <img src="https://img.shields.io/badge/SECURITY_AUTOMATION-00BFA6?style=for-the-badge" />
 </p>
 
 <hr/>
+
 
 
 
