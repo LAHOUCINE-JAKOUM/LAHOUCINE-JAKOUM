@@ -3,57 +3,73 @@
 </p>
 <div align="center">
 
-# LAHOUCINE JAKOUM
+# 👨‍💻 LAHOUCINE JAKOUM
 
-### Cybersecurity Analyst | AI Security Automation Developer
+### Cybersecurity & AI Student | Security Automation Developer
 
 **BUILD • SECURE • INNOVATE**
 
-Founder of ATLAS GUARD 🇲🇦
+I'm a 17-year-old student from Morocco passionate about Cybersecurity, Artificial Intelligence, and Security Automation.
+
+I'm focused on developing practical projects, exploring AI-driven security technologies, and building solutions that address real-world cybersecurity challenges.
+
+🚀 **Founder of ATLAS GUARD**
 
 ---
 
-</div>
+## 🛡️ About Me
 
-## 👨‍💻 About Me
+- 🇲🇦 Based in Morocco.
+- 🎓 AI & Cybersecurity Student.
+- 🔐 Interested in Blue Team, Threat Detection & Security Operations.
+- 🤖 Exploring AI Security and Intelligent Automation.
+- 🐍 Building security tools and automation workflows with Python.
+- 🚀 Working towards becoming a Cybersecurity Entrepreneur.
 
-- 🔐 Focused on Cybersecurity and AI Security.
-- 🚀 Founder of **ATLAS GUARD**.
-- 🛡️ Interested in Threat Detection & Security Automation.
-- 🐍 Building security tools with Python.
-- 🌍 Based in Morocco.
+## 🚀 Main Project — ATLAS GUARD
 
-## ⚡ Technical Skills
+**Enterprise Security Intelligence Platform**
 
-| Category | Technologies |
-|---|---|
-| Programming | Python |
-| Operating Systems | Linux, Windows |
-| Cybersecurity | Threat Detection, SIEM, SOC |
-| AI | Machine Learning, AI Security |
-| Development | Git, GitHub, FastAPI |
+ATLAS GUARD is my main cybersecurity project, focused on helping organizations improve their security visibility and understand their cyber risks.
 
-## 🚀 Featured Projects
+Key areas:
 
-- **ATLAS GUARD** — Enterprise Cybersecurity Platform.
-- **AI-Cybersecurity-Toolkit** — AI-powered security toolkit.
-- **Brute-Force-Detection-Tool** — Login attack detection.
-- **Log-Analyzer-Python** — Security log analysis.
-- **AI-Network-Anomaly-Detector** — Network anomaly detection.
-- **AI-Phishing-Email-Detector** — Phishing detection.
+- 🔍 Asset & Identity Visibility
+- 🛡️ Security Findings & Risk Prioritization
+- 🎯 Attack Path Analysis
+- 🌐 Threat Intelligence
+- 📊 Security Posture Monitoring
+- 🤖 AI-Powered Security Intelligence
 
-## 🎯 Current Focus
+**Vision:** Building practical cybersecurity solutions for Moroccan businesses and organizations.
 
-Cybersecurity • AI Security • Threat Intelligence • Security Automation
+## 💻 Other Projects
 
-## 🤝 Connect With Me
+### 🤖 O3DI-CYBER-IA
+An independent AI-powered cybersecurity assistant project exploring intelligent security assistance and automation.
 
-- GitHub: https://github.com/houssainjacoum91-hue
-- Portfolio: https://houssainjacoum91-hue.github.io
-- LinkedIn: https://www.linkedin.com/
+### 🏪 SPORT FLOW
+A business management application designed to simplify inventory, sales, and daily operations for sports shops.
 
-<div align="center">
+## ⚙️ Technical Interests
 
-**BUILDING A SAFER DIGITAL WORLD 🇲🇦**
+- Python & Security Automation
+- Artificial Intelligence & AI Security
+- SIEM & Security Operations
+- Threat Intelligence & Detection Engineering
+- Blue Team & Defensive Security
+- Security Engineering
 
-</div>
+## 📚 Learning & Development
+
+Continuously improving my knowledge through cybersecurity labs, technical research, hands-on projects, and professional learning platforms.
+
+## 🎯 My Vision
+
+To build innovative Cybersecurity and AI solutions from Morocco, contribute to the cybersecurity ecosystem, and develop technology that makes organizations more secure.
+
+**BUILD • SECURE • INNOVATE**
+
+---
+
+*Thanks for visiting my profile! 🇲🇦*
