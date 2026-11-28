@@ -1,0 +1,34 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#020817"/>
+      <stop offset="55%" stop-color="#071b38"/>
+      <stop offset="100%" stop-color="#00101f"/>
+    </linearGradient>
+    <linearGradient id="blue" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#087cff"/>
+      <stop offset="100%" stop-color="#00e5ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="320" fill="url(#bg)"/>
+  <g stroke="#087cff" opacity=".3" fill="none">
+    <path d="M0 50H1200 M0 100H1200 M0 150H1200 M0 200H1200 M0 250H1200"/>
+    <path d="M100 0V320 M200 0V320 M300 0V320 M900 0V320 M1000 0V320 M1100 0V320"/>
+    <path d="M0 270L200 180 300 220 450 80 600 150 780 40 950 160 1200 50"/>
+  </g>
+  <g transform="translate(90 65)">
+    <path d="M75 0L145 27V95Q145 160 75 195Q5 160 5 95V27Z" fill="#062b57" stroke="url(#blue)" stroke-width="5"/>
+    <path d="M75 42V112 M48 78H102" stroke="#00dfff" stroke-width="9" stroke-linecap="round"/>
+    <path d="M50 120L75 145 100 120" fill="none" stroke="#00dfff" stroke-width="6"/>
+  </g>
+  <text x="290" y="115" fill="#ffffff" font-size="49" font-family="Arial,sans-serif" font-weight="bold">LAHOUCINE <tspan fill="#16bfff">JAKOUM</tspan></text>
+  <text x="294" y="158" fill="#dceaff" font-size="22" font-family="Arial,sans-serif">Cybersecurity Analyst | AI Security Automation Developer</text>
+  <text x="295" y="215" fill="#00cfff" font-size="25" font-family="Arial,sans-serif" font-weight="bold" letter-spacing="5">BUILD • SECURE • INNOVATE</text>
+  <path d="M295 238H900" stroke="#087cff" stroke-width="2" opacity=".7"/>
+  <text x="295" y="277" fill="#ffffff" font-size="20" font-family="Arial,sans-serif">FOUNDER OF ATLAS GUARD</text>
+  <text x="915" y="115" fill="#ffffff" font-size="31" font-family="Arial,sans-serif" font-weight="bold">ATLAS GUARD</text>
+  <text x="915" y="148" fill="#7bdcff" font-size="16" font-family="Arial,sans-serif">CYBERSECURITY FOR MOROCCO</text>
+  <path d="M900 65V175" stroke="#00cfff" stroke-width="2"/>
+  <text x="1100" y="275" fill="#00cfff" font-size="26">🇲🇦</text>
+</svg>
