@@ -5,7 +5,8 @@
 
 # LAHOUCINE JAKOUM
 
-### Cybersecurity & AI Student | Security Automation Developer
+###  AI & Cybersecurity student 
+ AI-Augmented Cybersecurity Engineer
 
 <p>
   <img src="https://img.shields.io/badge/Cybersecurity-0A66C2?style=for-the-badge&logo=shieldsdotio&logoColor=white"/>
