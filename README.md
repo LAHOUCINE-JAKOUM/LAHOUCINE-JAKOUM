@@ -1,4 +1,6 @@
-
+<p align="center">
+  <img src="assets/banner.svg" width="100%" alt="Lahoucine Jakoum - Cybersecurity"/>
+</p>
 <div align="center">
 
 # LAHOUCINE JAKOUM
