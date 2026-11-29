@@ -1,5 +1,19 @@
 ![Lahoucine Jakoum — AI & cybersecurity student and project builder](assets/banner.svg)
 
+### 🤖 AI & Automation
+
+<p>
+<img src="https://img.shields.io/badge/AI_Security-7657FF?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Machine_Learning-FF6F00?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Security_Automation-00B8D9?style=for-the-badge"/>
+</p>
+
+### 💻 Programming & Tools
+
+<p align="left">
+<img src="https://skillicons.dev/icons?i=python,fastapi,postgres,sqlite,git,github,vscode,linux,docker&theme=dark"/>
+</p>
+
 # Lahoucine Jakoum
 
 **AI-Augmented Cybersecurity Engineer**<br>
