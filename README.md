@@ -1,38 +1,43 @@
-![Lahoucine Jakoum — cybersecurity student and project builder](assets/banner.svg)
+![Lahoucine Jakoum — AI & cybersecurity student and project builder](assets/banner.svg)
 
 # Lahoucine Jakoum
 
-17-year-old student in Morocco. Python, log analysis, detection engineering. Learning in public.
+**AI-Augmented Cybersecurity Engineer**<br>
+AI & Cybersecurity Student • Project Builder
 
-## What this profile is
+17-year-old student in Morocco, learning AI and cybersecurity.
 
-These repositories are learning projects and small demonstrations. Each project
-describes its input, output, and limitations. They are not production security
-systems or claims of professional experience.
-## What I am working on now
+## About this profile
 
-- [soc-lab](https://github.com/houssainjacoum91-hue/soc-lab) — a local Python CLI
-  for parsing logs, applying JSON rules, and generating reports.
+I share learning projects and small demonstrations as I build my skills. They
+are educational examples, not production security systems or proof of
+professional experience.
 
-## Selected work
+## Current learning focus
+
+Python, log analysis, and SIEM.
+
+## What I am working on
+
+- [soc-lab](https://github.com/houssainjacoum91-hue/soc-lab) — a local Python
+  CLI for parsing logs, applying JSON rules, and generating reports.
+
+## Selected learning projects
 
 - [AI-Phishing-Email-Detector](https://github.com/houssainjacoum91-hue/AI-Phishing-Email-Detector) —
-  Naive Bayes text classification on a tiny synthetic dataset served with Flask.
-  Limits: no email-header analysis or representative real-world evaluation.
+  Naive Bayes text classification on a tiny synthetic dataset, served with Flask.
+  Limits: it does not analyze email headers or represent real-world performance.
 - [SOC-Sentinel](https://github.com/houssainjacoum91-hue/SOC-Sentinel) —
-  A regex-based offline demo using hard-coded synthetic log strings.
+  regex-based analysis of hard-coded synthetic log strings.
   Limits: no file input, network input, AI, or live monitoring.
 - [Log-Analyzer-Python](https://github.com/houssainjacoum91-hue/Log-Analyzer-Python) —
-  A standard-library utility that counts failed-login markers by valid IPv4 address.
-  Limits: no severity model, correlation, or attack determination.
+  counts failed-login markers by valid IPv4 address.
+  Limits: counts are not severity scores or proof of an attack.
 
 ## Stack
 
-Python, standard library, unittest, Git, HTML/CSS.
-Currently learning: log parsing, detection rules, blue-team workflows.
+Python, standard library, unittest, Git, HTML, and CSS.
 
 ## Contact
 
 - [GitHub profile](https://github.com/houssainjacoum91-hue)
-
-Founder & CEO @atlas_guard

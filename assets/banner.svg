@@ -1,123 +1,54 @@
-
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
-
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#020817"/>
       <stop offset="55%" stop-color="#071b38"/>
       <stop offset="100%" stop-color="#00101f"/>
     </linearGradient>
-
-    <linearGradient id="blue" x1="0" y1="0" x2="1" y2="0">
+    <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0%" stop-color="#087cff"/>
       <stop offset="100%" stop-color="#00e5ff"/>
     </linearGradient>
-
-    <filter id="glow">
-      <feGaussianBlur stdDeviation="5" result="blur"/>
-      <feMerge>
-        <feMergeNode in="blur"/>
-        <feMergeNode in="SourceGraphic"/>
-      </feMerge>
-    </filter>
   </defs>
 
-  <!-- Background -->
-  <rect width="1200" height="320" rx="12" fill="url(#bg)"/>
+  <rect width="1200" height="360" rx="12" fill="url(#background)"/>
 
-  <!-- Cyber Grid -->
-  <g stroke="#087cff" opacity=".18" fill="none">
-    <path d="M0 50H1200 M0 100H1200 M0 150H1200 M0 200H1200 M0 250H1200"/>
-    <path d="M100 0V320 M200 0V320 M300 0V320 M900 0V320 M1000 0V320 M1100 0V320"/>
-    <path d="M0 270L200 180 300 220 450 80 600 150 780 40 950 160 1200 50"/>
+  <g stroke="#087cff" opacity=".14" fill="none">
+    <path d="M0 60H1200 M0 120H1200 M0 180H1200 M0 240H1200 M0 300H1200"/>
+    <path d="M120 0V360 M240 0V360 M360 0V360 M840 0V360 M960 0V360 M1080 0V360"/>
+    <path d="M0 320L220 225 350 275 500 125 670 205 850 65 1020 190 1200 95"/>
   </g>
 
-  <!-- Shield Logo -->
-  <g transform="translate(90 65)" filter="url(#glow)">
-    <path d="M75 0L145 27V95Q145 160 75 195Q5 160 5 95V27Z"
-          fill="#062b57" stroke="url(#blue)" stroke-width="5"/>
-    <path d="M75 42V112 M48 78H102"
+  <g transform="translate(72 75)">
+    <path d="M82 0L158 29V112Q158 181 82 220Q6 181 6 112V29Z"
+          fill="#062b57" stroke="url(#cyan)" stroke-width="5"/>
+    <path d="M82 48V130 M52 89H112"
           stroke="#00dfff" stroke-width="9" stroke-linecap="round"/>
-    <path d="M50 120L75 145 100 120"
+    <path d="M55 139L82 166 109 139"
           fill="none" stroke="#00dfff" stroke-width="6"/>
   </g>
 
-  <!-- Name -->
-  <text x="290" y="105"
-        fill="#ffffff"
-        font-size="49"
-        font-family="Arial, sans-serif"
-        font-weight="bold">
+  <text x="285" y="94" fill="#ffffff" font-size="46"
+        font-family="Arial, sans-serif" font-weight="700" letter-spacing="1">
     LAHOUCINE <tspan fill="#16bfff">JAKOUM</tspan>
   </text>
 
-  <!-- Professional title -->
-  <text x="294" y="155"
-        fill="#dceaff"
-        font-size="25"
+  <text x="288" y="145" fill="#00cfff" font-size="25"
+        font-family="Arial, sans-serif" font-weight="700" letter-spacing=".5">
+    AI-Augmented Cybersecurity Engineer
+  </text>
+  <text x="288" y="181" fill="#dceaff" font-size="22"
         font-family="Arial, sans-serif">
-    AI &amp; Cybersecurity Student
+    AI &amp; Cybersecurity Student • Project Builder
+  </text>
+  <text x="288" y="229" fill="#9bdfff" font-size="19"
+        font-family="Arial, sans-serif">
+    Python • Log Analysis • SIEM
   </text>
 
-  <text x="294" y="195"
-        fill="#00cfff"
-        font-size="23"
-        font-family="Arial, sans-serif"
-        font-weight="bold">
-    Cybersecurity Student &amp; Project Builder
-  </text>
-
-  <!-- Motto -->
-  <text x="295" y="250"
-        fill="#00cfff"
-        font-size="22"
-        font-family="Arial, sans-serif"
-        font-weight="bold"
-        letter-spacing="4">
+  <path d="M288 253H1090" stroke="#087cff" stroke-width="2" opacity=".65"/>
+  <text x="288" y="299" fill="#00cfff" font-size="22"
+        font-family="Arial, sans-serif" font-weight="700" letter-spacing="4">
     BUILD • SECURE • INNOVATE
   </text>
-
-  <path d="M295 265H850"
-        stroke="#087cff"
-        stroke-width="2"
-        opacity=".7"/>
-
-  <!-- Portfolio branding -->
-  <path d="M900 65V255" stroke="#00cfff" stroke-width="2"/>
-
-  <text x="930" y="120"
-        fill="#ffffff"
-        font-size="31"
-        font-family="Arial, sans-serif"
-        font-weight="bold">
-    PORTFOLIO
-  </text>
-
-  <text x="930" y="155"
-        fill="#7bdcff"
-        font-size="16"
-        font-family="Arial, sans-serif">
-    CYBERSECURITY • SOFTWARE
-  </text>
-
-  <text x="930" y="205"
-        fill="#ffffff"
-        font-size="16"
-        font-family="Arial, sans-serif">
-    HANDS-ON DEMONSTRATIONS
-  </text>
-
-  <text x="930" y="240"
-        fill="#00cfff"
-        font-size="19"
-        font-family="Arial, sans-serif">
-    MOROCCO 🇲🇦
-  </text>
-
-  <!-- Decorative Elements -->
-  <circle cx="1130" cy="35" r="4" fill="#00e5ff"/>
-  <circle cx="1160" cy="55" r="3" fill="#087cff"/>
-  <circle cx="1100" cy="280" r="5" fill="#00e5ff"/>
-
 </svg>
-
