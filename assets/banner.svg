@@ -51,7 +51,7 @@
     LAHOUCINE <tspan fill="#16bfff">JAKOUM</tspan>
   </text>
 
-  <!-- Updated Professional Titles -->
+  <!-- Professional title -->
   <text x="294" y="155"
         fill="#dceaff"
         font-size="25"
@@ -64,7 +64,7 @@
         font-size="23"
         font-family="Arial, sans-serif"
         font-weight="bold">
-    AI-Augmented Cybersecurity Engineer
+    Cybersecurity Student &amp; Project Builder
   </text>
 
   <!-- Motto -->
@@ -82,7 +82,7 @@
         stroke-width="2"
         opacity=".7"/>
 
-  <!-- ATLAS GUARD Branding -->
+  <!-- Portfolio branding -->
   <path d="M900 65V255" stroke="#00cfff" stroke-width="2"/>
 
   <text x="930" y="120"
@@ -90,21 +90,21 @@
         font-size="31"
         font-family="Arial, sans-serif"
         font-weight="bold">
-    ATLAS GUARD
+    PORTFOLIO
   </text>
 
   <text x="930" y="155"
         fill="#7bdcff"
         font-size="16"
         font-family="Arial, sans-serif">
-    CYBERSECURITY PLATFORM
+    CYBERSECURITY • SOFTWARE
   </text>
 
   <text x="930" y="205"
         fill="#ffffff"
         font-size="16"
         font-family="Arial, sans-serif">
-    FOUNDER &amp; PROJECT LEAD
+    HANDS-ON DEMONSTRATIONS
   </text>
 
   <text x="930" y="240"
