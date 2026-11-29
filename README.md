@@ -2,32 +2,39 @@
 
 # Lahoucine Jakoum
 
-**Cybersecurity student | Python project builder in Morocco**
+17-year-old student in Morocco. Python, log analysis, detection engineering. Learning in public.
 
-## About
+## What this profile is
 
-I'm Lahoucine Jakoum, a 17-year-old student from Morocco passionate about
-cybersecurity, artificial intelligence, and software development.
+These repositories are learning projects and small demonstrations. Each project
+describes its input, output, and limitations. They are not production security
+systems or claims of professional experience.
 
-I build small public projects while learning defensive security, detection,
-and automation. The repositories below are demonstrations, not production
-security products.
+## What I am working on now
 
-## Selected public projects
+- [soc-lab](https://github.com/houssainjacoum91-hue/soc-lab) — a local Python CLI
+  for parsing logs, applying JSON rules, and generating reports.
 
-- [Phishing Text Classification Demo](https://github.com/houssainjacoum91-hue/AI-Phishing-Email-Detector) —
-  a local text-classification demo trained on a small synthetic dataset. It
-  does not inspect email headers and must not be used to judge real email.
-- [Portfolio website](https://github.com/houssainjacoum91-hue/houssainjacoum91-hue.github.io) —
-  a static HTML/CSS profile page.
+## Selected work
 
-## Technologies and learning interests
+- [AI-Phishing-Email-Detector](https://github.com/houssainjacoum91-hue/AI-Phishing-Email-Detector) —
+  Naive Bayes text classification on a tiny synthetic dataset served with Flask.
+  Limits: no email-header analysis or representative real-world evaluation.
+- [SOC-Sentinel](https://github.com/houssainjacoum91-hue/SOC-Sentinel) —
+  A regex-based offline demo using hard-coded synthetic log strings.
+  Limits: no file input, network input, AI, or live monitoring.
+- [Log-Analyzer-Python](https://github.com/houssainjacoum91-hue/Log-Analyzer-Python) —
+  A standard-library utility that counts failed-login markers by valid IPv4 address.
+  Limits: no severity model, correlation, or attack determination.
 
-**Used in these public examples:** Python, HTML, CSS, and Git.
+## Stack
 
-**Current learning interests:** blue-team workflows, security automation,
-threat detection, and machine learning.
+Python, standard library, unittest, Git, HTML/CSS.
+
+Currently learning: log parsing, detection rules, blue-team workflows.
 
 ## Contact
 
 - [GitHub profile](https://github.com/houssainjacoum91-hue)
+
+Founder & CEO @atlas_guard
