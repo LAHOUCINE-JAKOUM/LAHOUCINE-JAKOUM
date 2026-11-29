@@ -9,7 +9,6 @@
 These repositories are learning projects and small demonstrations. Each project
 describes its input, output, and limitations. They are not production security
 systems or claims of professional experience.
-
 ## What I am working on now
 
 - [soc-lab](https://github.com/houssainjacoum91-hue/soc-lab) — a local Python CLI
