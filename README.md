@@ -29,7 +29,6 @@ systems or claims of professional experience.
 ## Stack
 
 Python, standard library, unittest, Git, HTML/CSS.
-
 Currently learning: log parsing, detection rules, blue-team workflows.
 
 ## Contact
